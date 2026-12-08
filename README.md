@@ -2,6 +2,10 @@
 
 # Laravel Rust Mixpanel
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-mixpanel?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mixpanel/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-mixpanel/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-mixpanel/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-mixpanel?style=flat-square)](LICENSE.md)
+
 [Mixpanel browser snippet](https://mixpanel.com) for [Laravel for Rust](https://laravel.com/rust), with its settings stored in the database: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-mixpanel](https://github.com/jeffersongoncalves/laravel-mixpanel). The settings live in the same `settings` rows (group `mixpanel`), through [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), so a PHP app and a Rust app can share them.
